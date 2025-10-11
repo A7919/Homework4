@@ -102,15 +102,15 @@ public class Main {
         int D = 83690;
         int K = 76230;
         double percent = 0.1;
-        double totalM = M + M * percent;
-        double totalD = D + D * percent;
-        double totalK = K + K * percent;
-        double diffM = totalM - M;
-        System.out.println(" Маша теперь получает  " + totalM + " рублей. Годовой доход вырос на " + diffM + " рублей ");
-        double diffD = totalD - D;
-        System.out.println(" Денис теперь получает  " + totalD + " рублей. Годовой доход вырос на " + diffD + " рублей ");
-        double diffK = totalK - K;
-        System.out.println(" Кристина теперь получает  " + totalK + " рублей. Годовой доход вырос на " + diffK + " рублей ");
+        double salaryMasha = M + M * percent;
+        double salaryDenis = D + D * percent;
+        double salaryKristina = K + K * percent;
+        double diffMasha = salaryMasha - M;
+        System.out.println(" Маша теперь получает  " + salaryMasha + " рублей. Годовой доход вырос на " + diffMasha + " рублей ");
+        double diffDenis = salaryDenis - D;
+        System.out.println(" Денис теперь получает  " + salaryDenis + " рублей. Годовой доход вырос на " + diffDenis + " рублей ");
+        double diffKristina = salaryKristina - K;
+        System.out.println(" Кристина теперь получает  " + salaryKristina + " рублей. Годовой доход вырос на " + diffKristina + " рублей ");
 
 
 
