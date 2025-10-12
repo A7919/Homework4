@@ -98,18 +98,18 @@ public class Main {
         System.out.println(" В среднем на похудение  спортсмена  уйдет " + average + " день");
 
         // Задача № 8
-        int M = 67760;
-        int D = 83690;
-        int K = 76230;
+        int nameMasha = 67760;
+        int nameDenis = 83690;
+        int nameKristina = 76230;
         double percent = 0.1;
-        double salaryMasha = M + M * percent;
-        double salaryDenis = D + D * percent;
-        double salaryKristina = K + K * percent;
-        double diffMasha = salaryMasha - M;
+        double salaryMasha = nameMasha + nameMasha * percent;
+        double salaryDenis = nameDenis + nameDenis * percent;
+        double salaryKristina = nameKristina + nameKristina * percent;
+        double diffMasha = salaryMasha - nameMasha;
         System.out.println(" Маша теперь получает  " + salaryMasha + " рублей. Годовой доход вырос на " + diffMasha + " рублей ");
-        double diffDenis = salaryDenis - D;
+        double diffDenis = salaryDenis - nameDenis;
         System.out.println(" Денис теперь получает  " + salaryDenis + " рублей. Годовой доход вырос на " + diffDenis + " рублей ");
-        double diffKristina = salaryKristina - K;
+        double diffKristina = salaryKristina - nameKristina;
         System.out.println(" Кристина теперь получает  " + salaryKristina + " рублей. Годовой доход вырос на " + diffKristina + " рублей ");
 
 
